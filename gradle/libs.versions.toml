@@ -1,0 +1,22 @@
+# Central place for every version. Bump here, it propagates everywhere.
+# Referenced in build.gradle.kts as `libs.<name>` / `libs.plugins.<name>`.
+
+[versions]
+kotlin = "2.1.0"
+velocity = "3.4.0-SNAPSHOT"
+shadow = "8.3.11"
+run-velocity = "2.3.0"
+foojay = "0.8.0"
+configurate = "4.2.0"
+packetevents = "2.13.0"   # low-level packets — see docs/PACKETEVENTS.md
+
+[libraries]
+velocity-api = { module = "com.velocitypowered:velocity-api", version.ref = "velocity" }
+# YAML config (swap the loader artifact for hocon/gson/xml to change format).
+configurate-yaml = { module = "org.spongepowered:configurate-yaml", version.ref = "configurate" }
+packetevents-velocity = { module = "com.github.retrooper:packetevents-velocity", version.ref = "packetevents" }
+
+[plugins]
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+shadow = { id = "com.gradleup.shadow", version.ref = "shadow" }
+run-velocity = { id = "xyz.jpenilla.run-velocity", version.ref = "run-velocity" }

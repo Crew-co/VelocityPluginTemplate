@@ -1,0 +1,9 @@
+{
+  "id": "${id}",
+  "name": "${name}",
+  "version": "${version}",
+  "description": "${description}",
+  "authors": ["${author}"],
+  "dependencies": [],
+  "main": "${main}"
+}

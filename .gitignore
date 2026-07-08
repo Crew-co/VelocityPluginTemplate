@@ -1,0 +1,14 @@
+# Gradle
+.gradle/
+build/
+
+# run-velocity working directory
+run/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
